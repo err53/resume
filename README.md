@@ -1,6 +1,6 @@
 # My Resume / CV / Cover Letter
 
-https://err53.github.io/resume/resume.pdf
+https://www.jhuang.dev/resume.pdf
 
 Ideas:
 - Semver releases
