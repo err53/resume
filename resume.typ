@@ -43,7 +43,7 @@
 == Work Experience
 
 #work(
-  title: "Software Analyst",
+  title: "Software Engineer",
   location: "Toronto, ON",
   company: "Voleon",
   dates: dates-helper(start-date: "Nov 2025", end-date: "Nov 2026"),
